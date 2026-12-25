@@ -13,13 +13,13 @@ The plugin was initially written and maintained by [Jörn Zaefferer](http://bass
 
 Starting with Version 1.15.0 [Markus Staab](https://github.com/staabm) took over the maintenance of the codebase in February 2016. Since July 2016 [Brahim Arkni](https://github.com/Arkni) assisted Markus, and a few months later Brahim joined the jQuery Validation core team.
 
-**Current version:** 1.22.1
+**Current version:** 1.23.0
 
 **License:** MIT
 
 ### Files:
-- [Download](https://github.com/jquery-validation/jquery-validation/releases/tag/1.22.1) - zip-Archive with source code, minified and packed version, demos and examples
-- [Changelog](https://github.com/jquery-validation/jquery-validation/releases/tag/1.22.1)
+- [Download](https://github.com/jquery-validation/jquery-validation/releases/tag/1.23.0) - zip-Archive with source code, minified and packed version, demos and examples
+- [Changelog](https://github.com/jquery-validation/jquery-validation/releases/tag/1.23.0)
 - [Demos](/demo/)
 - [Documentation](documentation/)
 - [GitHub Repository](https://github.com/jquery-validation/jquery-validation)
@@ -28,10 +28,10 @@ Starting with Version 1.15.0 [Markus Staab](https://github.com/staabm) took over
 - [NPM](https://www.npmjs.com/package/jquery-validation): `npm i jquery-validation`
 
 ### [Latest files on jsDelivr CDN](https://www.jsdelivr.com/package/npm/jquery-validation) (hotlinking welcome):
-- [https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/jquery.validate.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/jquery.validate.js)
-- [https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/jquery.validate.min.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/jquery.validate.min.js)
-- [https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/additional-methods.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/additional-methods.js)
-- [https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/additional-methods.min.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/additional-methods.min.js)
+- [https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/jquery.validate.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/jquery.validate.js)
+- [https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/jquery.validate.min.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/jquery.validate.min.js)
+- [https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/additional-methods.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/additional-methods.js)
+- [https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/additional-methods.min.js](https://cdn.jsdelivr.net/npm/jquery-validation@1.23.0/dist/additional-methods.min.js)
 
 ### Dependencies
 #### Required
